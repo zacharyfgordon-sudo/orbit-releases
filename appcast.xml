@@ -5,6 +5,14 @@
     <description>Updates for Orbit for Mac</description>
     <language>en</language>
     <item>
+      <title>BlackBook 1.0</title>
+      <pubDate>Fri, 18 Dec 2026 23:02:21 +0000</pubDate>
+      <sparkle:version>2612181802</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/zacharyfgordon-sudo/orbit-releases/releases/download/v1.0-2612181802/BlackBook-1.0-2612181802.zip" sparkle:edSignature="A+tDtLDNdjdE7Pv4milemwZ4R0O2cbDIK7lhmy0Fw7y45ReoVqMxDWxoOCTnaiXagjbJ/S9hX1GGiyUw9xVIBA==" length="294963830" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Orbit 1.0</title>
       <pubDate>Fri, 18 Dec 2026 22:27:57 +0000</pubDate>
       <sparkle:version>2612181727</sparkle:version>
