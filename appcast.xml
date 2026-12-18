@@ -6,6 +6,14 @@
     <language>en</language>
     <item>
       <title>Orbit 1.0</title>
+      <pubDate>Fri, 18 Dec 2026 18:17:26 +0000</pubDate>
+      <sparkle:version>2612181317</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/zacharyfgordon-sudo/orbit-releases/releases/download/v1.0-2612181317/Orbit-1.0-2612181317.zip" sparkle:edSignature="3alGAMtmuD12aCDkvRHlR+9sXszqPtXtZGCVWYy/jeBTjkL1VnzsqYhfQonBG6TxgVnsEOJS947bbgPI4poVDQ==" length="294311516" type="application/octet-stream"/>
+    </item>
+    <item>
+      <title>Orbit 1.0</title>
       <pubDate>Fri, 18 Dec 2026 14:46:26 +0000</pubDate>
       <sparkle:version>2612180946</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
