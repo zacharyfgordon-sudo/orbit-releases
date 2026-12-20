@@ -6,6 +6,14 @@
     <language>en</language>
     <item>
       <title>BlackBook 1.0</title>
+      <pubDate>Sun, 20 Dec 2026 23:28:26 +0000</pubDate>
+      <sparkle:version>2612201828</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/zacharyfgordon-sudo/orbit-releases/releases/download/v1.0-2612201828/BlackBook-1.0-2612201828.zip" sparkle:edSignature="7J0GZAa/cGMU4l2SBW9Qytl4MV1/ZrKtYyzGQQNBRZ//3fo/19Vs63QItL01Pwua2EZJt2edSXQeOqdWFNsQBQ==" length="296029691" type="application/octet-stream"/>
+    </item>
+    <item>
+      <title>BlackBook 1.0</title>
       <pubDate>Sun, 20 Dec 2026 23:02:28 +0000</pubDate>
       <sparkle:version>2612201802</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
